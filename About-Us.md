@@ -1,0 +1,1 @@
+Solidarity Family is a community-driven initiative dedicated to fostering support, unity, and compassion among families. We believe in the power of solidarity to uplift individuals and create lasting change in society.
