@@ -1,0 +1,1 @@
+Solidarity Family, we believe in the power of community to drive change. Our mission is to create a supportive network where people can collaborate, uplift one another, and take action for a better life.
